@@ -1,0 +1,6 @@
+account_id,company_name,segment,industry,current_arr,created_at
+A001,Acme Corp,SMB,Manufacturing,12000,2023-01-15
+A002,Globex Inc,Mid-Market,Technology,45000,2022-11-02
+A003,Initech,Enterprise,Technology,180000,2021-06-10
+A004,Umbrella Co,Mid-Market,Healthcare,72000,2022-03-22
+A005,Stark Industries,Enterprise,Engineering,350000,2020-09-18

@@ -1,0 +1,6 @@
+opp_id,account_id,owner_name,stage,amount,created_date,close_date,is_closed,is_won
+O1001,A001,Alice Smith,Qualification,8000,2024-01-10,,false,false
+O1002,A002,Bob Jones,Proposal,22000,2024-01-05,,false,false
+O1003,A003,Carol Lee,Negotiation,95000,2023-12-01,,false,false
+O1004,A004,Alice Smith,Closed Won,30000,2023-11-15,2023-12-20,true,true
+O1005,A005,Bob Jones,Closed Lost,120000,2023-10-01,2023-11-05,true,false
